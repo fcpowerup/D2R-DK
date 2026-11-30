@@ -4,33 +4,30 @@
 
 支持国服与国际服多开，每个账号独立保存画质、键位、Mod 和启动参数，内置宝宝巴士与窗口布局管理。
 
-## 本次更新（v0.2.0）
+## 本次更新（v0.2.1）
 
-- 适配国际服 3.4 版本
-- 适配红叶 2.9
-- 适配 WILL 3.4.0.1
-- TZ/DC 监控新增国际服备用源
-- Win10 用户也可以用上 Win11 的 UI 设计
+- 新增自动波（Pro）
+- 大量的兼容性优化
 - 若干问题修复
 
 ## 下载
 
-当前正式版：**v0.2.0.062** · build **2611232106**。
+当前正式版：**v0.2.1.017** · build **2611301518**。
 
-- [下载 ZIP（程序与离线使用说明）](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.0-build2611232106/D2R-DK_v0.2.0_build2611232106_p.zip)
-- [下载 EXE](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.0-build2611232106/D2R-DK_v0.2.0_build2611232106_p.exe)
-- [EXE 哈希文件](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.0-build2611232106/D2R-DK_v0.2.0_build2611232106_p.txt)
-- [ZIP 哈希文件](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.0-build2611232106/D2R-DK_v0.2.0_build2611232106_p.zip.txt)
+- [下载 ZIP（程序与离线使用说明）](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.1-build2611301518/D2R-DK_v0.2.1_build2611301518_p.zip)
+- [下载 EXE](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.1-build2611301518/D2R-DK_v0.2.1_build2611301518_p.exe)
+- [EXE 哈希文件](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.1-build2611301518/D2R-DK_v0.2.1_build2611301518_p.txt)
+- [ZIP 哈希文件](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.1-build2611301518/D2R-DK_v0.2.1_build2611301518_p.zip.txt)
 
 EXE SHA256：
 
 ```text
-4BC50846415C0D3CEB63413738EDBC207F40D8EA51F79592E72CEE32F8F45789
+3E8605F9D74DB0682127DA64B5B82C41A01FB9790E036BAE2A6E9356D6815774
 ```
 
 ## 使用说明
 
-[在线图文说明](https://fcpowerup.github.io/D2R-DK/) · [离线单文件说明](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.0-build2611232106/D2R-DK-user-guide.html)
+[在线图文说明](https://fcpowerup.github.io/D2R-DK/) · [离线单文件说明](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.1-build2611301518/D2R-DK-user-guide.html)
 
 ## 运行环境
 
