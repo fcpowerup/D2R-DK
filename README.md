@@ -4,25 +4,26 @@
 
 支持国服与国际服多开，每个账号独立保存画质、键位、Mod 和启动参数，内置宝宝巴士与窗口布局管理。
 
-## 本次更新（v0.2.1）
+## 本次更新（v0.2.2）
 
-- 新增自动波（Pro）
-- 大量的兼容性优化
-- 若干问题修复
+- 新增黑毛建房模式
+- 增加3.4版本攻速计算器
+- 内置使用说明
+- BUG修复和稳定性提升
 
 ## 下载
 
-当前正式版：**v0.2.1.017** · build **2611301518**。
+当前正式版：**v0.2.2.005** · build **2612161544**。
 
-- [下载 ZIP（程序与离线使用说明）](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.1-build2611301518/D2R-DK_v0.2.1_build2611301518_p.zip)
-- [下载 EXE](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.1-build2611301518/D2R-DK_v0.2.1_build2611301518_p.exe)
-- [EXE 哈希文件](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.1-build2611301518/D2R-DK_v0.2.1_build2611301518_p.txt)
-- [ZIP 哈希文件](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.1-build2611301518/D2R-DK_v0.2.1_build2611301518_p.zip.txt)
+- [下载 ZIP](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.2-build2612161544/D2R-DK_v0.2.2_build2612161544_p.zip)
+- [下载 EXE](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.2-build2612161544/D2R-DK_v0.2.2_build2612161544_p.exe)
+- [EXE 哈希文件](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.2-build2612161544/D2R-DK_v0.2.2_build2612161544_p.txt)
+- [ZIP 哈希文件](https://github.com/fcpowerup/D2R-DK/releases/download/v0.2.2-build2612161544/D2R-DK_v0.2.2_build2612161544_p.zip.txt)
 
 EXE SHA256：
 
 ```text
-3E8605F9D74DB0682127DA64B5B82C41A01FB9790E036BAE2A6E9356D6815774
+12542DA224D35C8B9C15D49A37224BFCECA468FCE758FF80E000F800BE536763
 ```
 
 ## 使用说明
